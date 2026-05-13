@@ -1,0 +1,7 @@
+echo "# Alerquina-streaming-" >> README.md
+git init
+git adicionar README.md
+git commit -m "primero commit"
+git branch -M principal
+git remoto adicionar origem https://github.com/ddgonion-a11y/Alerquina-streaming-.git
+git push -u origem principal
